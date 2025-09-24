@@ -1,0 +1,87 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.window {
+  width: 565px;  
+}
+
+.main-content {
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 2px dashed #7e183e;  
+}
+
+.main-content h1 {
+  padding: 0;
+  margin: -4px 0 0 0;
+  font-size: 68px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #212121;
+}
+
+.main-content h2 {  
+  padding: 0;
+  margin: 0; 
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  color: #333333;
+}
+
+.main-content h3 {  
+  padding: 0;
+  margin: 0;
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  color: #656565;
+}
+
+.description {
+  margin: 25px 20px 20px 0;
+  padding: 0;
+  text-align: justify;
+  font-size: 21px;
+  letter-spacing: 0.4px;
+  line-height: 1.3;
+  color: #413935;
+}
+
+.divider {
+  margin: 6px auto;
+  width: 80%;  
+  border: 1px solid #f0f0f0;
+}
+
+.purchase-info {
+  width: 100%;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.price {
+  font-size: 55px;
+  letter-spacing: 2px;
+  color: #212121;
+}
+
+.purchase-info button {
+  margin: 14px 0;
+  padding: 0 33px;
+  background-color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;  
+  color: #f7f9f5;
+  border-radius: 0;
+}
